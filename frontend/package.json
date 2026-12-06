@@ -30,5 +30,10 @@
     "playwright": "1.63.0",
     "typescript": "6.0.3",
     "tsx": "4.23.12"
+  },
+  "overrides": {
+    "pptxgenjs": {
+      "image-size": "^2.0.4"
+    }
   }
 }
