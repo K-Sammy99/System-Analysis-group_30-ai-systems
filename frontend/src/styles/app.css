@@ -443,7 +443,7 @@ html[data-motion='reduced'] [data-reveal] { opacity: 1; transform: none; }
 .env-sidebar.is-collapsed .env-nav a { justify-content: center; }
 .env-sidebar.is-collapsed [data-tip]::after { left: calc(100% + 10px); top: 50%; transform: translate(0, -50%); }
 .env-sidebar__switch { margin-top: 12px; }
-.env-content { min-width: 0; display: grid; gap: var(--space-5); }
+.env-content { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); }
 .env-section { position: relative; scroll-margin-top: calc(var(--header-h) + 16px); padding: var(--space-5) var(--space-5) var(--space-5) 72px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); }
 .env-section__letter { position: absolute; left: 20px; top: 22px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; font-weight: 800; color: #fff; background: var(--accent); }
 .env-section h2 { font-size: 1.35rem; }
@@ -460,9 +460,9 @@ html[data-motion='reduced'] [data-reveal] { opacity: 1; transform: none; }
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
 .nfr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-3); }
 .stack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: var(--space-3); }
-.ai-cards { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
-.ai-card { padding: var(--space-4); border-radius: 14px; background: var(--surface-2); border: 1px solid var(--border); }
-.ai-card header { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px; }
+.ai-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.ai-card { min-width: 0; overflow-wrap: anywhere; padding: var(--space-4); border-radius: 14px; background: var(--surface-2); border: 1px solid var(--border); }
+.ai-card header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: flex-start; margin-bottom: 10px; }
 .ai-card header h3 { margin: 0; }
 .ai-card header .ai-badge { margin-left: auto; flex-shrink: 0; }
 .ai-card__n { display: grid; place-items: center; flex-shrink: 0; width: 30px; height: 30px; border-radius: 9px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--indigo-500), var(--teal-500)); }
