@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Lesson 3 · Balancing DFD levels (source for the System 21 lesson video)</title>
+<!-- Recorded to MP4 by tools/video/record.mjs. Original animation by Group 30; no third-party assets. -->
+<style>
+  html, body { margin: 0; width: 1280px; height: 720px; overflow: hidden; background: #0b1026; font-family: Inter, "Segoe UI", Arial, sans-serif; color: #eef0ff; }
+  .scene { position: absolute; inset: 0; opacity: 0; animation: show var(--d) linear var(--s) both; }
+  @keyframes show { 0% { opacity: 0; } 6% { opacity: 1; } 94% { opacity: 1; } 100% { opacity: 0; } }
+  .title { display: grid; place-content: center; text-align: center; gap: 14px; background: radial-gradient(60% 70% at 70% 30%, rgba(108,99,255,0.35), transparent), #0b1026; }
+  .kicker { color: #1fd1c1; letter-spacing: 0.18em; font-weight: 700; font-size: 20px; }
+  h1 { margin: 0; font-size: 64px; }
+  .sub { color: #aab3df; font-size: 26px; }
+  .cap { position: absolute; left: 0; right: 0; bottom: 34px; text-align: center; font-size: 28px; }
+  .cap span { background: rgba(0,0,0,0.65); padding: 8px 18px; border-radius: 10px; }
+  .head { position: absolute; top: 34px; left: 60px; font-size: 34px; font-weight: 800; }
+  .head small { display: block; color: #1fd1c1; font-size: 18px; letter-spacing: 0.14em; }
+  svg text { font-family: inherit; }
+  .grow { animation: pop 0.6s ease-out both; animation-delay: var(--a); }
+  @keyframes pop { from { opacity: 0; transform: scale(0.9); } }
+  .flow { stroke-dasharray: 10 8; animation: dash 1s linear infinite, fadein 0.6s ease-out both; animation-delay: 0s, var(--a); }
+  @keyframes dash { to { stroke-dashoffset: -18; } }
+  @keyframes fadein { from { opacity: 0; } }
+  .check { font-size: 30px; line-height: 1.9; position: absolute; top: 150px; left: 140px; }
+  .check div { opacity: 0; animation: fadein 0.6s ease-out both; animation-delay: var(--a); animation-fill-mode: forwards; }
+  .check div { animation-name: appear; }
+  @keyframes appear { from { opacity: 0; transform: translateX(-12px); } to { opacity: 1; transform: none; } }
+  .ok { color: #3fbf7f; font-weight: 800; }
+  .big { display: grid; place-content: center; text-align: center; font-size: 70px; font-weight: 800; color: #3fbf7f; }
+</style>
+</head>
+<body>
+<!-- Scene 1: title (0–6 s) -->
+<section class="scene title" style="--s:0s;--d:6s">
+  <div class="kicker">CSC 205 · SYSTEMS ANALYSIS &amp; DESIGN</div>
+  <h1>Lesson 3 · Balancing DFD levels</h1>
+  <div class="sub">How a Level 1 diagram must agree with the context diagram</div>
+  <div class="cap"><span>A two-minute idea in forty seconds</span></div>
+</section>
+
+<!-- Scene 2: Level 0 (6–17 s) -->
+<section class="scene" style="--s:6s;--d:11s">
+  <div class="head"><small>LEVEL 0 · CONTEXT DIAGRAM</small>The whole system is one process</div>
+  <svg width="1280" height="720" viewBox="0 0 1280 720">
+    <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9aa5ff"/></marker></defs>
+    <g class="grow" style="--a:0.3s"><rect x="110" y="300" width="200" height="90" rx="6" fill="#151e48" stroke="#9aa5ff" stroke-width="2"/><text x="210" y="352" text-anchor="middle" font-size="26" fill="#eef0ff">Student</text></g>
+    <g class="grow" style="--a:0.8s"><circle cx="640" cy="345" r="110" fill="#1b2560" stroke="#6c63ff" stroke-width="3"/><text x="640" y="335" text-anchor="middle" font-size="28" font-weight="800" fill="#eef0ff">0</text><text x="640" y="370" text-anchor="middle" font-size="24" fill="#eef0ff">Course System</text></g>
+    <g class="grow" style="--a:1.3s"><rect x="970" y="300" width="200" height="90" rx="6" fill="#151e48" stroke="#9aa5ff" stroke-width="2"/><text x="1070" y="352" text-anchor="middle" font-size="26" fill="#eef0ff">Lecturer</text></g>
+    <path class="flow" style="--a:2s" d="M310 325 L530 325" stroke="#1fd1c1" stroke-width="3" fill="none" marker-end="url(#a)"/><text x="420" y="310" text-anchor="middle" font-size="20" fill="#1fd1c1">submission</text>
+    <path class="flow" style="--a:2.6s" d="M530 370 L310 370" stroke="#f2a03d" stroke-width="3" fill="none" marker-end="url(#a)"/><text x="420" y="400" text-anchor="middle" font-size="20" fill="#f2a03d">marks</text>
+    <path class="flow" style="--a:3.2s" d="M750 325 L970 325" stroke="#1fd1c1" stroke-width="3" fill="none" marker-end="url(#a)"/><text x="860" y="310" text-anchor="middle" font-size="20" fill="#1fd1c1">scripts to mark</text>
+    <path class="flow" style="--a:3.8s" d="M970 370 L750 370" stroke="#f2a03d" stroke-width="3" fill="none" marker-end="url(#a)"/><text x="860" y="400" text-anchor="middle" font-size="20" fill="#f2a03d">approved marks</text>
+  </svg>
+  <div class="cap"><span>Four named flows cross the system boundary</span></div>
+</section>
+
+<!-- Scene 3: Level 1 (17–29 s) -->
+<section class="scene" style="--s:17s;--d:12s">
+  <div class="head"><small>LEVEL 1</small>Process 0 opens into sub-processes and a data store</div>
+  <svg width="1280" height="720" viewBox="0 0 1280 720">
+    <defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0L10,5L0,10z" fill="#9aa5ff"/></marker></defs>
+    <rect x="70" y="300" width="170" height="80" rx="6" fill="#151e48" stroke="#9aa5ff" stroke-width="2"/><text x="155" y="347" text-anchor="middle" font-size="24" fill="#eef0ff">Student</text>
+    <rect x="1040" y="300" width="170" height="80" rx="6" fill="#151e48" stroke="#9aa5ff" stroke-width="2"/><text x="1125" y="347" text-anchor="middle" font-size="24" fill="#eef0ff">Lecturer</text>
+    <g class="grow" style="--a:0.4s"><rect x="380" y="200" width="200" height="100" rx="18" fill="#1b2560" stroke="#6c63ff" stroke-width="3"/><text x="480" y="240" text-anchor="middle" font-size="22" font-weight="800" fill="#eef0ff">1.0</text><text x="480" y="272" text-anchor="middle" font-size="21" fill="#eef0ff">Submit Work</text></g>
+    <g class="grow" style="--a:1s"><rect x="700" y="200" width="200" height="100" rx="18" fill="#1b2560" stroke="#6c63ff" stroke-width="3"/><text x="800" y="240" text-anchor="middle" font-size="22" font-weight="800" fill="#eef0ff">2.0</text><text x="800" y="272" text-anchor="middle" font-size="21" fill="#eef0ff">Mark Work</text></g>
+    <g class="grow" style="--a:1.6s"><path d="M520 470 H780 M520 530 H780 M520 470 V530" stroke="#1fd1c1" stroke-width="3" fill="none"/><text x="560" y="508" font-size="22" fill="#eef0ff">D1  Submissions</text></g>
+    <path class="flow" style="--a:2.4s" d="M240 320 L380 270" stroke="#1fd1c1" stroke-width="3" fill="none" marker-end="url(#b)"/><text x="236" y="258" font-size="18" fill="#1fd1c1">submission</text>
+    <path class="flow" style="--a:3s" d="M480 300 L560 470" stroke="#9aa5ff" stroke-width="3" fill="none" marker-end="url(#b)"/><text x="532" y="380" font-size="18" fill="#9aa5ff">stored work</text>
+    <path class="flow" style="--a:3.6s" d="M740 470 L770 300" stroke="#9aa5ff" stroke-width="3" fill="none" marker-end="url(#b)"/><text x="772" y="410" font-size="18" fill="#9aa5ff">work to mark</text>
+    <path class="flow" style="--a:4.2s" d="M900 250 L1040 320" stroke="#1fd1c1" stroke-width="3" fill="none" marker-end="url(#b)"/><text x="940" y="262" font-size="18" fill="#1fd1c1">scripts to mark</text>
+    <path class="flow" style="--a:4.8s" d="M1040 360 L900 290" stroke="#f2a03d" stroke-width="3" fill="none" marker-end="url(#b)"/><text x="905" y="400" font-size="18" fill="#f2a03d">approved marks</text>
+    <path class="flow" style="--a:5.4s" d="M880 300 C 960 700, 220 690, 160 382" stroke="#f2a03d" stroke-width="3" fill="none" marker-end="url(#b)"/><text x="560" y="622" font-size="18" fill="#f2a03d">marks</text>
+  </svg>
+  <div class="cap"><span>The same four flows reappear, now attached to sub-processes</span></div>
+</section>
+
+<!-- Scene 4: checklist (29–38 s) -->
+<section class="scene" style="--s:29s;--d:9s">
+  <div class="head"><small>CHECK BEFORE YOU SUBMIT</small>Three rules for a balanced DFD</div>
+  <div class="check">
+    <div style="--a:0.5s"><span class="ok">✓</span> Every Level 0 flow appears at Level 1, with the same name and direction</div>
+    <div style="--a:2.5s"><span class="ok">✓</span> External entities never connect straight to a data store</div>
+    <div style="--a:4.5s"><span class="ok">✓</span> Every process has at least one input and one output</div>
+  </div>
+  <div class="cap"><span>The platform runs these checks on all 22 systems’ diagrams</span></div>
+</section>
+
+<!-- Scene 5: end (38–42 s) -->
+<section class="scene big" style="--s:38s;--d:4s">Balanced ✓<div class="sub" style="font-size:26px;font-weight:400;color:#aab3df">Next: Lesson 4 · Entity relationship diagrams</div></section>
+</body>
+</html>

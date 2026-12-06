@@ -1,0 +1,9 @@
+# Netlify / Cloudflare Pages response headers for the static site (copied into dist/ by the build).
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(self), microphone=(), geolocation=()
+
+/option1/*
+  Cache-Control: public, max-age=86400

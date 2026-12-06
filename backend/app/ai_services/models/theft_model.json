@@ -1,0 +1,30 @@
+{
+  "name": "Non-Technical Loss Detector",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "usage_vs_own_history",
+    "usage_vs_neighbours",
+    "zero_reading_days",
+    "tamper_alerts",
+    "night_day_ratio"
+  ],
+  "coefficients": {
+    "usage_vs_own_history": -3.991162,
+    "usage_vs_neighbours": -2.03681,
+    "zero_reading_days": 0.423083,
+    "tamper_alerts": 1.040557,
+    "night_day_ratio": -0.843366
+  },
+  "intercept": 4.47354,
+  "threshold": 0.4,
+  "positive_rate": 0.164,
+  "training": {
+    "rows": 3000,
+    "test_rows": 1000,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.849,
+    "auc": 0.768
+  }
+}

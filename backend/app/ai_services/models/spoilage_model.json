@@ -1,0 +1,30 @@
+{
+  "name": "Spoilage Risk Model",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "hours_in_transit",
+    "load_temp_c",
+    "ripeness_0_1",
+    "plastic_crates",
+    "refrigerated"
+  ],
+  "coefficients": {
+    "hours_in_transit": 0.101458,
+    "load_temp_c": 0.128645,
+    "ripeness_0_1": 2.284635,
+    "plastic_crates": -0.960346,
+    "refrigerated": -1.370898
+  },
+  "intercept": -7.259428,
+  "threshold": 0.3,
+  "positive_rate": 0.152,
+  "training": {
+    "rows": 3000,
+    "test_rows": 1000,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.834,
+    "auc": 0.755
+  }
+}

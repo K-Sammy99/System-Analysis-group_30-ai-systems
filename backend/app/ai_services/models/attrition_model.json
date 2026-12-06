@@ -1,0 +1,30 @@
+{
+  "name": "Attrition Risk Predictor",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "tenure_years",
+    "overtime_hours_month",
+    "satisfaction_1_5",
+    "months_since_raise",
+    "commute_minutes"
+  ],
+  "coefficients": {
+    "tenure_years": -0.085908,
+    "overtime_hours_month": 0.042568,
+    "satisfaction_1_5": -0.7941,
+    "months_since_raise": 0.030192,
+    "commute_minutes": 0.008387
+  },
+  "intercept": 1.532781,
+  "threshold": 0.5,
+  "positive_rate": 0.502,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.657,
+    "auc": 0.706
+  }
+}

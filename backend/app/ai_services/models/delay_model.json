@@ -1,0 +1,30 @@
+{
+  "name": "Project Delay Predictor",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "schedule_gap_pct",
+    "rain_days_4w",
+    "late_deliveries_4w",
+    "change_orders",
+    "crew_change_pct"
+  ],
+  "coefficients": {
+    "schedule_gap_pct": 0.14152,
+    "rain_days_4w": 0.139761,
+    "late_deliveries_4w": 0.408992,
+    "change_orders": 0.293203,
+    "crew_change_pct": -0.0266
+  },
+  "intercept": -1.573759,
+  "threshold": 0.5,
+  "positive_rate": 0.4,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.736,
+    "auc": 0.81
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Drug Demand Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "units per week",
+  "features": [
+    "units_last_week",
+    "rainy_season",
+    "harmattan",
+    "antimalarial_in_rainy_season",
+    "month_end"
+  ],
+  "coefficients": {
+    "units_last_week": 0.804074,
+    "rainy_season": 2.733477,
+    "harmattan": 3.359038,
+    "antimalarial_in_rainy_season": 21.801606,
+    "month_end": 5.136584
+  },
+  "intercept": 1.940632,
+  "residual_sd": 5.2146,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.942,
+    "mae": 4.17
+  }
+}

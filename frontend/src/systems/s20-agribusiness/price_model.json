@@ -1,0 +1,30 @@
+{
+  "name": "Commodity Price Advisor",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "GHS per crate (52 kg)",
+  "features": [
+    "price_last_week",
+    "lean_season",
+    "imports_arriving",
+    "rainfall_mm_last_month",
+    "festive_period"
+  ],
+  "coefficients": {
+    "price_last_week": 0.817618,
+    "lean_season": 158.03909,
+    "imports_arriving": -107.371923,
+    "rainfall_mm_last_month": 0.382253,
+    "festive_period": 88.711532
+  },
+  "intercept": 121.638868,
+  "residual_sd": 57.4314,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.942,
+    "mae": 45.827
+  }
+}

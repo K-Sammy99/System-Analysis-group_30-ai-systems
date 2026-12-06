@@ -1,0 +1,30 @@
+{
+  "name": "Scalper & Bot Detector",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "seconds_to_checkout",
+    "tickets_in_order",
+    "accounts_on_device",
+    "orders_from_ip_last_hour",
+    "pointer_events"
+  ],
+  "coefficients": {
+    "seconds_to_checkout": -0.028338,
+    "tickets_in_order": 0.534179,
+    "accounts_on_device": 0.78526,
+    "orders_from_ip_last_hour": 0.872982,
+    "pointer_events": -0.068181
+  },
+  "intercept": -1.065455,
+  "threshold": 0.5,
+  "positive_rate": 0.057,
+  "training": {
+    "rows": 3750,
+    "test_rows": 1250,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.942,
+    "auc": 0.77
+  }
+}

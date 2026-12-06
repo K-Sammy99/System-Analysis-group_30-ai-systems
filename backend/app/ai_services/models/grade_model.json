@@ -1,0 +1,30 @@
+{
+  "name": "Grade Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "final mark (%)",
+  "features": [
+    "assignment_avg",
+    "quiz_avg",
+    "attendance_pct",
+    "lessons_completed_pct",
+    "late_submissions"
+  ],
+  "coefficients": {
+    "assignment_avg": 0.379377,
+    "quiz_avg": 0.301222,
+    "attendance_pct": 0.135186,
+    "lessons_completed_pct": 0.120512,
+    "late_submissions": -1.511422
+  },
+  "intercept": -7.70555,
+  "residual_sd": 6.0028,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.816,
+    "mae": 4.765
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Ticket Sales Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "share of capacity sold",
+  "features": [
+    "share_sold_now",
+    "days_to_event",
+    "headliner_followers_k",
+    "ticket_price_ghs",
+    "weekend"
+  ],
+  "coefficients": {
+    "share_sold_now": 0.635187,
+    "days_to_event": 0.004529,
+    "headliner_followers_k": 0.000116,
+    "ticket_price_ghs": -0.000348,
+    "weekend": 0.067533
+  },
+  "intercept": 0.176637,
+  "residual_sd": 0.0494,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.826,
+    "mae": 0.04
+  }
+}

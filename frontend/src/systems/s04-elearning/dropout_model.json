@@ -1,0 +1,30 @@
+{
+  "name": "Dropout Risk Early-Warning",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "attendance_rate",
+    "active_days_30",
+    "average_score",
+    "score_trend",
+    "late_submissions"
+  ],
+  "coefficients": {
+    "attendance_rate": -3.033377,
+    "active_days_30": -0.121332,
+    "average_score": -0.039363,
+    "score_trend": -0.072936,
+    "late_submissions": 0.285653
+  },
+  "intercept": 4.389224,
+  "threshold": 0.5,
+  "positive_rate": 0.294,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.732,
+    "auc": 0.718
+  }
+}

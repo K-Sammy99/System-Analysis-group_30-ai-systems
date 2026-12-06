@@ -1,0 +1,8 @@
+# Backend dependencies. Versions are those the API and its tests were run with.
+starlette==1.7.0
+uvicorn==0.54.0
+# Model training only (backend/app/ai_services/train_*.py); the API itself scores models with the standard library.
+scikit-learn==1.9.1
+numpy==2.5.3
+# PostgreSQL driver, needed only when DATABASE_URL is postgresql://… (development uses SQLite).
+psycopg[binary]>=3.2,<4

@@ -1,0 +1,30 @@
+{
+  "name": "Material Consumption Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "50 kg cement bags per day",
+  "features": [
+    "area_planned_m2",
+    "concrete_area_m2",
+    "blockwork_area_m2",
+    "workers_on_site",
+    "rain"
+  ],
+  "coefficients": {
+    "area_planned_m2": 0.091023,
+    "concrete_area_m2": 0.107946,
+    "blockwork_area_m2": 0.050132,
+    "workers_on_site": 0.400633,
+    "rain": -9.112352
+  },
+  "intercept": 3.030186,
+  "residual_sd": 4.1234,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.909,
+    "mae": 3.198
+  }
+}

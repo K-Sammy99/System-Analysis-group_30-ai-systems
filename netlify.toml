@@ -1,0 +1,14 @@
+# Netlify settings for deploying from a Git repository (GitHub, GitLab, Bitbucket).
+# Netlify builds the frontend and publishes frontend/dist. Security headers are in frontend/public/_headers,
+# so they also apply when you drag and drop the dist folder instead.
+# Full guide: documentation/DEPLOYMENT.md
+
+[build]
+  base = "frontend"
+  command = "npm install && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+  # The test browser is not needed to build the site.
+  PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD = "1"

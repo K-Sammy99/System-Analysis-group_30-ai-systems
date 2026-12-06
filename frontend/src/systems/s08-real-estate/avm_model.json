@@ -1,0 +1,34 @@
+{
+  "name": "Automated Valuation Model",
+  "algorithm": "Linear regression on log rent (scikit-learn)",
+  "unit": "log(GHS per month)",
+  "features": [
+    "bedrooms",
+    "floor_area_sqm",
+    "prime_area",
+    "km_to_cbd",
+    "furnished",
+    "backup_power_water",
+    "building_age_years"
+  ],
+  "coefficients": {
+    "bedrooms": 0.118165,
+    "floor_area_sqm": 0.00587,
+    "prime_area": 0.470091,
+    "km_to_cbd": -0.012725,
+    "furnished": 0.218373,
+    "backup_power_water": 0.113065,
+    "building_age_years": -0.006312
+  },
+  "intercept": 7.386944,
+  "residual_sd": 0.1516,
+  "training": {
+    "rows": 3000,
+    "test_rows": 1000,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.881,
+    "mae": 0.12
+  }
+}

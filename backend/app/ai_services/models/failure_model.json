@@ -1,0 +1,28 @@
+{
+  "name": "Equipment Failure Predictor",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "vibration_rms_mm_s",
+    "bearing_temp_c",
+    "motor_current_a",
+    "hours_since_service"
+  ],
+  "coefficients": {
+    "vibration_rms_mm_s": 0.774609,
+    "bearing_temp_c": 0.052278,
+    "motor_current_a": 0.264153,
+    "hours_since_service": 0.001049
+  },
+  "intercept": -14.387319,
+  "threshold": 0.3,
+  "positive_rate": 0.038,
+  "training": {
+    "rows": 3750,
+    "test_rows": 1250,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.955,
+    "auc": 0.859
+  }
+}

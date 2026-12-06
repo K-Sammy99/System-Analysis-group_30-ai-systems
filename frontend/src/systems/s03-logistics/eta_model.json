@@ -1,0 +1,30 @@
+{
+  "name": "ETA Prediction Model",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "minutes",
+  "features": [
+    "distance_km",
+    "remaining_stops",
+    "peak_hour",
+    "rain",
+    "heavy_truck"
+  ],
+  "coefficients": {
+    "distance_km": 1.531214,
+    "remaining_stops": 6.411024,
+    "peak_hour": 13.819705,
+    "rain": 8.996976,
+    "heavy_truck": 4.816624
+  },
+  "intercept": 4.776397,
+  "residual_sd": 6.9584,
+  "training": {
+    "rows": 3000,
+    "test_rows": 1000,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.945,
+    "mae": 5.527
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Claim Fraud Scorer",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "days_since_policy_start",
+    "claim_to_value_ratio",
+    "prior_claims_2y",
+    "days_to_report",
+    "night_incident",
+    "police_report"
+  ],
+  "coefficients": {
+    "days_since_policy_start": -0.004076,
+    "claim_to_value_ratio": 3.987189,
+    "prior_claims_2y": 0.54555,
+    "days_to_report": 0.068091,
+    "night_incident": 0.723009,
+    "police_report": -0.910721
+  },
+  "intercept": -2.643165,
+  "threshold": 0.3,
+  "positive_rate": 0.065,
+  "training": {
+    "rows": 3750,
+    "test_rows": 1250,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.938,
+    "auc": 0.806
+  }
+}

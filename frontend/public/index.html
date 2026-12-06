@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-motion="full">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Group 30 · 21 AI-Powered Systems</title>
+  <meta name="description" content="Group 30 System Analysis and Design project: 21 AI-powered systems with full analysis, diagrams, live demos and presentations." />
+  <meta name="theme-color" content="#070b1c" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" />
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    try {
+      var t = localStorage.getItem('g30-theme'); if (t) document.documentElement.dataset.theme = t;
+      var m = localStorage.getItem('g30-reduced-motion');
+      if (m === '1' || (m === null && matchMedia('(prefers-reduced-motion: reduce)').matches)) document.documentElement.dataset.motion = 'reduced';
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>This platform needs JavaScript to run its live demonstrations and presentations.</noscript>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

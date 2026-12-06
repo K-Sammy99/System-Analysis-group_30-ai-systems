@@ -1,0 +1,30 @@
+{
+  "name": "Member Churn Predictor",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "visits_last_30d",
+    "visit_change",
+    "tenure_months",
+    "has_trainer",
+    "classes_last_30d"
+  ],
+  "coefficients": {
+    "visits_last_30d": -0.267999,
+    "visit_change": -0.253064,
+    "tenure_months": -0.027517,
+    "has_trainer": -0.900315,
+    "classes_last_30d": -0.253308
+  },
+  "intercept": 0.736614,
+  "threshold": 0.4,
+  "positive_rate": 0.125,
+  "training": {
+    "rows": 3000,
+    "test_rows": 1000,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.869,
+    "auc": 0.763
+  }
+}

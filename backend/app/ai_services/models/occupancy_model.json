@@ -1,0 +1,30 @@
+{
+  "name": "Occupancy Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "occupancy share (0\u20131)",
+  "features": [
+    "days_ahead",
+    "share_booked",
+    "weekend",
+    "city_event",
+    "peak_season"
+  ],
+  "coefficients": {
+    "days_ahead": 0.001227,
+    "share_booked": 0.550562,
+    "weekend": 0.089187,
+    "city_event": 0.158781,
+    "peak_season": 0.096589
+  },
+  "intercept": 0.222913,
+  "residual_sd": 0.0489,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.842,
+    "mae": 0.039
+  }
+}

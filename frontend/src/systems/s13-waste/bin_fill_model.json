@@ -1,0 +1,30 @@
+{
+  "name": "Bin Fill-Rate Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "% of bin per day",
+  "features": [
+    "households_served",
+    "commercial_area",
+    "market_day",
+    "rainy_season",
+    "festive_period"
+  ],
+  "coefficients": {
+    "households_served": 0.416482,
+    "commercial_area": 9.29355,
+    "market_day": 11.881182,
+    "rainy_season": 2.837725,
+    "festive_period": 9.899152
+  },
+  "intercept": 2.078717,
+  "residual_sd": 3.3465,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.928,
+    "mae": 2.646
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Ingredient Prep Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "covers per dinner service",
+  "features": [
+    "same_day_last_week",
+    "weekend",
+    "payday",
+    "public_holiday",
+    "rain",
+    "promotion"
+  ],
+  "coefficients": {
+    "same_day_last_week": 0.607132,
+    "weekend": 33.769498,
+    "payday": 22.192668,
+    "public_holiday": 39.084371,
+    "rain": -16.497692,
+    "promotion": 15.237344
+  },
+  "intercept": 19.174063,
+  "residual_sd": 9.3155,
+  "training": {
+    "rows": 1875,
+    "test_rows": 625,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.891,
+    "mae": 7.491
+  }
+}

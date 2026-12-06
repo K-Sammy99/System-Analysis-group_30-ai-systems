@@ -1,0 +1,30 @@
+{
+  "name": "Grid Load Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "MW",
+  "features": [
+    "same_hour_yesterday_mw",
+    "temperature_c",
+    "evening_peak",
+    "weekend",
+    "public_holiday"
+  ],
+  "coefficients": {
+    "same_hour_yesterday_mw": 0.779201,
+    "temperature_c": 0.158296,
+    "evening_peak": 1.596796,
+    "weekend": -0.540334,
+    "public_holiday": -0.751652
+  },
+  "intercept": -3.847368,
+  "residual_sd": 0.554,
+  "training": {
+    "rows": 3750,
+    "test_rows": 1250,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.945,
+    "mae": 0.438
+  }
+}

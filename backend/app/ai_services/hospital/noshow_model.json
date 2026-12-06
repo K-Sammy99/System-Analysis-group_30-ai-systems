@@ -1,0 +1,35 @@
+{
+  "name": "No-Show Predictor",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "features": [
+    "lead_days",
+    "prior_no_shows",
+    "distance_km",
+    "sms_opt_in",
+    "specialist_clinic",
+    "rain_forecast"
+  ],
+  "coefficients": {
+    "lead_days": 0.05042,
+    "prior_no_shows": 0.60737,
+    "distance_km": 0.02897,
+    "sms_opt_in": -0.84818,
+    "specialist_clinic": -0.20168,
+    "rain_forecast": 0.40735
+  },
+  "intercept": -2.42416,
+  "threshold": 0.35,
+  "training": {
+    "rows": 4500,
+    "test_rows": 1500,
+    "no_show_rate": 0.208,
+    "data": "generated sample bookings (fictional)",
+    "seed": 30
+  },
+  "metrics": {
+    "accuracy": 0.779,
+    "auc": 0.711,
+    "precision": 0.457,
+    "recall": 0.337
+  }
+}

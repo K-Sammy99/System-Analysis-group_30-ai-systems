@@ -1,0 +1,30 @@
+{
+  "name": "Yield & Harvest Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "tonnes per acre (maize)",
+  "features": [
+    "season_rain_mm",
+    "fertiliser_kg_acre",
+    "crop_health",
+    "improved_seed",
+    "weedings"
+  ],
+  "coefficients": {
+    "season_rain_mm": 0.001123,
+    "fertiliser_kg_acre": 0.00606,
+    "crop_health": 0.960899,
+    "improved_seed": 0.276299,
+    "weedings": 0.066342
+  },
+  "intercept": 0.190643,
+  "residual_sd": 0.1792,
+  "training": {
+    "rows": 2250,
+    "test_rows": 750,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.802,
+    "mae": 0.142
+  }
+}

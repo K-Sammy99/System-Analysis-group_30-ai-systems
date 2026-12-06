@@ -1,0 +1,11 @@
+**/node_modules
+frontend/dist
+frontend/test-results
+presentations
+**/__pycache__
+**/*.pyc
+**/*.sqlite3
+**/*.log
+.env
+.venv
+.git

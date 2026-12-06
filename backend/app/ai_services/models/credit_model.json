@@ -1,0 +1,31 @@
+{
+  "name": "Alternative Credit Scorer",
+  "algorithm": "Logistic regression (scikit-learn)",
+  "score_scale": "300 + 550 \u00d7 P(repay on time)",
+  "features": [
+    "log_monthly_inflow_k",
+    "inflow_volatility",
+    "months_history",
+    "utility_on_time",
+    "debt_ratio"
+  ],
+  "coefficients": {
+    "log_monthly_inflow_k": 0.413591,
+    "inflow_volatility": -2.094735,
+    "months_history": 0.023553,
+    "utility_on_time": 2.034057,
+    "debt_ratio": -3.623613
+  },
+  "intercept": -0.43094,
+  "threshold": 0.5,
+  "positive_rate": 0.691,
+  "training": {
+    "rows": 3750,
+    "test_rows": 1250,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "accuracy": 0.722,
+    "auc": 0.722
+  }
+}

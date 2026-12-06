@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+Lesson 3: balancing DFD levels. How a Level 1 diagram must agree with the context diagram.
+
+00:00:06.000 --> 00:00:17.000
+Level 0, the context diagram: the whole system is one process. Four named flows cross the boundary: submission, marks, scripts to mark and approved marks.
+
+00:00:17.000 --> 00:00:29.000
+Level 1: process 0 opens into 1.0 Submit Work, 2.0 Mark Work and the data store D1 Submissions. The same four flows reappear, attached to sub-processes.
+
+00:00:29.000 --> 00:00:38.000
+Three rules: every Level 0 flow appears at Level 1 with the same name and direction; entities never connect straight to a data store; every process has an input and an output.
+
+00:00:38.000 --> 00:00:42.000
+Balanced. Next: Lesson 4, entity relationship diagrams.

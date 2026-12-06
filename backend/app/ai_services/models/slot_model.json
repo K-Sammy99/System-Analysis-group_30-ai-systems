@@ -1,0 +1,30 @@
+{
+  "name": "Slot Demand Forecaster",
+  "algorithm": "Linear regression (scikit-learn)",
+  "unit": "share of chairs booked",
+  "features": [
+    "weekend",
+    "evening",
+    "weekday_morning",
+    "payday_week",
+    "festive_season"
+  ],
+  "coefficients": {
+    "weekend": 0.259869,
+    "evening": 0.210171,
+    "weekday_morning": -0.148529,
+    "payday_week": 0.115925,
+    "festive_season": 0.191941
+  },
+  "intercept": 0.347938,
+  "residual_sd": 0.0846,
+  "training": {
+    "rows": 3000,
+    "test_rows": 1000,
+    "data": "generated sample records (fictional)"
+  },
+  "metrics": {
+    "r2": 0.839,
+    "mae": 0.067
+  }
+}
