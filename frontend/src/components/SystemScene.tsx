@@ -71,7 +71,7 @@ const SCENES: Record<string, Scene> = {
     <rect x={157} y={122} width="50" height="9" rx="4" fill={a} /><text x={182} y={129} textAnchor="middle" fontSize="6" fill="#fff" fontWeight="700">Recommended</text>
     <path d="M232 104 h30 l-6 22 h-20 z" fill="#f2a03d" /><circle cx={240} cy={132} r="3.5" fill="#fff" /><circle cx={254} cy={132} r="3.5" fill="#fff" />
     <Person x={276} y={150} shirt="#1fd1c1" skin={1} />
-    <rect x={226} y={44} width={70} height={26} rx="8" fill="#f4f6ff" /><text x={261} y={60} textAnchor="middle" fontSize="7" fill={INK}>Order out for delivery</text>
+    <rect x={226} y={44} width={70} height={26} rx="8" fill="#f4f6ff" /><text x={261} y={55} textAnchor="middle" fontSize="7" fill={INK}><tspan x={261}>Order out</tspan><tspan x={261} dy="9">for delivery</tspan></text>
   </>,
   hospital: (a) => <>
     <Ground c="#16204a" />
