@@ -1208,3 +1208,6 @@ html[data-motion='reduced'] .dg-flowing svg path[marker-end]:not([stroke-dasharr
 .player__tools > [data-tip]:last-child::after, .site-header [data-tip]:last-child::after { left: auto; right: 0; transform: translate(0, -4px); }
 .player__tools > [data-tip]:last-child:hover::after, .player__tools > [data-tip]:last-child:focus-visible::after,
 .site-header [data-tip]:last-child:hover::after, .site-header [data-tip]:last-child:focus-visible::after { transform: translate(0, 0); }
+/* Header tool tooltips open leftwards so hidden ones never widen the page */
+.header-tools [data-tip]::after { left: auto; right: 0; transform: translate(0, -4px); }
+.header-tools [data-tip]:hover::after, .header-tools [data-tip]:focus-visible::after { transform: translate(0, 0); }
